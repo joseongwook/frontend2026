@@ -82,7 +82,7 @@ function Fruits() {
   const deleteData = (num) => {
     if (window.confirm('정말 삭제 하시겠습니까?')) {
       axios
-        .delete(`http://localhost:9070/fruits/${num}`)
+        .delete(`https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/fruits/${num}`)
         .then(() => {
           alert('데이터가 성공적으로 삭제되었습니다.');
           loadData(); // 삭제 후 목록 재조회 + setFruitsCount 갱신
