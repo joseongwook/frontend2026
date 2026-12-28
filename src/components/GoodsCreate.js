@@ -34,7 +34,7 @@ function GoodsCreate() {
       });
 
       try {
-        const res = await axios.get('http://localhost:9070/goods');
+        const res = await axios.get('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/goods');
         const list = Array.isArray(res.data)
           ? res.data
           : Array.isArray(res.data?.data)
