@@ -28,7 +28,7 @@ function GoodsCreate() {
 
     setSubmitting(true);
     try {
-      await axios.post('http://localhost:9070/goods', {
+      await axios.post('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/goods', {
         ...form,
         g_cost: Number(form.g_cost),
       });
