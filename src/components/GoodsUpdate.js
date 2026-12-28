@@ -42,7 +42,7 @@ function GoodsUpdate() {
 
     // 백엔드 단건 조회 라우트(GET http://localhost:9070/goods/:g_code) 호출
     axios
-      .get(`http://localhost:9070/goods/${g_code}`)
+      .get(`https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/goods/${g_code}`)
       .then((res) => {
         console.log('단건 조회 응답:', res.data);
 
