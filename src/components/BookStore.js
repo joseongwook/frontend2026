@@ -43,7 +43,7 @@ function BookStore() {
   const loadData = () => {
     setErrorMsg('');
     axios
-      .get('http://localhost:9070/book_store')
+      .get('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/book_store')
       .then((res) => {
         let list = [];
         if (Array.isArray(res.data)) {
