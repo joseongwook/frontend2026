@@ -46,7 +46,7 @@ function FruitsCreate() {
 
     setSubmitting(true);
     try {
-      await axios.post('http://localhost:9070/fruits', {
+      await axios.post('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/fruits', {
         ...form,
         price: Number(form.price),
       });
