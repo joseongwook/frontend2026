@@ -94,7 +94,7 @@ function GoodsUpdate() {
 
     try {
       // 백엔드 수정 라우트(PUT http://localhost:9070/goods/:g_code)로 수정 데이터 전송
-      await axios.put(`http://localhost:9070/goods/${g_code}`, {
+      await axios.put(`https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/goods/${g_code}`, {
         g_name: form.g_name,
         g_cost: Number(form.g_cost), // 입력창 값은 문자열일 수 있으므로 숫자로 변환해 전달
       });
