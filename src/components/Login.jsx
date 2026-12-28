@@ -18,7 +18,7 @@ function Login() {
     setError('');
 
     try {
-      const res = await axios.post('http://localhost:9070/login', form);
+      const res = await axios.post('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/login', form);
 
       if (!res.data.token) {
         setError('인증 토큰을 받지 못했습니다.');
