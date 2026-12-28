@@ -75,7 +75,7 @@ function Noodle() {
   const loadData = () => {
     setErrorMsg('');
     axios
-      .get('http://localhost:9070/noodle')
+      .get('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/noodle')
       .then((res) => {
         console.log('GET /noodle 응답:', res.data);
 
@@ -110,7 +110,7 @@ function Noodle() {
   const deleteData = (num) => {
     if (window.confirm('정말 삭제 하시겠습니까?')) {
       axios
-        .delete(`http://localhost:9070/noodle/${num}`)
+        .delete(`https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/noodle/${num}`)
         .then(() => {
           alert('데이터가 성공적으로 삭제되었습니다.');
           loadData();
