@@ -11,7 +11,7 @@ import axios from 'axios'; // 백엔드(9070 포트)와 HTTP 통신하는 라이
 export const AlterContext = createContext(null);
 
 // Express + MySQL 백엔드 기본 주소
-const BASE_URL = 'http://localhost:9070';
+const BASE_URL = 'https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app';
 
 // 목록 API 응답(배열 또는 { data: 배열 })에서 개수 추출
 const extractCount = (payload) => {
