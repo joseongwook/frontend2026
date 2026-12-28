@@ -57,7 +57,7 @@ function BookStoreCreate() {
 
       // 등록 후 DB 기준 최신 개수를 다시 읽어 전역 배지(booksCount) 동기화
       try {
-        const res = await axios.get('http://localhost:9070/book_store');
+        const res = await axios.get('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/book_store');
         const list = Array.isArray(res.data)
           ? res.data
           : Array.isArray(res.data?.data)
