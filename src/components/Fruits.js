@@ -50,7 +50,7 @@ function Fruits() {
   const loadData = () => {
     setErrorMsg('');
     axios
-      .get('http://localhost:9070/fruits')
+      .get('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/fruits')
       .then((res) => {
         const list = Array.isArray(res.data)
           ? res.data
