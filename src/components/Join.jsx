@@ -57,7 +57,7 @@ function Join() {
 
     setSubmitting(true);
     try {
-      await axios.post('http://localhost:9070/register', {
+      await axios.post('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/register', {
         username: form.username.trim(),
         password: form.password,
       });
