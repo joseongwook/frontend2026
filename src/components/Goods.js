@@ -78,7 +78,7 @@ function Goods() {
   const loadData = () => {
     setErrorMsg(''); // 재조회 전 이전 에러 메시지 초기화
     axios
-      .get('http://localhost:9070/goods')
+      .get('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/goods')
       .then((res) => {
         console.log('GET /goods 응답:', res.data);
 
