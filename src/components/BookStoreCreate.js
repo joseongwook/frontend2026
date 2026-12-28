@@ -50,7 +50,7 @@ function BookStoreCreate() {
     setSubmitting(true);
     try {
       // 백엔드에 숫자 변환된 book_cnt와 함께 등록 요청
-      await axios.post('http://localhost:9070/book_store', {
+      await axios.post('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/book_store', {
         ...form,
         book_cnt: Number(form.book_cnt),
       });
