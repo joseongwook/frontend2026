@@ -52,7 +52,7 @@ function Question() {
 
     setSubmitting(true);
     try {
-      await axios.post('http://localhost:9070/api/question', formData);
+      await axios.post('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/api/question', formData);
 
       // DB 기준 최신 문의 수 재조회 (실패 시 최소 +1 보정)
       if (typeof refreshQuestionCount === 'function') {
