@@ -1,0 +1,52 @@
+h2{text-align: center;}
+.qna_form{max-width: 960px; margin: 0 auto 50px;}
+.qna_form .qna{position: relative;margin-bottom: 30px;}
+.qna_form .qna::after{content: ''; display: block; clear: both;}
+.qna_form .qna h3{font-size: 36px; text-align: center; margin-bottom: 30px;}
+.qna_form .qna .left_form,
+.qna_form .qna .right_form{width: 49%;}
+.qna_form .qna .left_form{float: left;}
+.qna_form .qna .right_form{
+  float: right;
+  height: 200px;
+  padding: 15px 10px;
+  background: rgba(0, 0, 0, 0.85);
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.left_form .row{padding: 0px 10px; height: 60px; line-height: 60px; margin-bottom: 10px; background: rgba(0, 0, 0, 0.85); border-radius: 4px; box-sizing: border-box;}
+.left_form .row:last-child{margin-bottom: 0;}
+
+.left_form .row label,
+.right_form .row label{min-width: 65px; display: inline-block; color: #ffffff;}
+
+.right_form .row{height: 100%;}
+.right_form .row label{vertical-align: top; padding-top: 2px;}
+.right_form .row textarea{
+  width: calc(100% - 75px); 
+  height: 100%;
+  background-color: transparent;
+  border: none;
+  color: #ffffff;
+  resize: none;
+  outline: none;
+  vertical-align: top;
+}
+.right_form p{display: flex; flex-direction: column;}
+.right_form p label{color: #ffffff; display: inline-block; margin-bottom: 5px;}
+.right_form p textarea{background-color: transparent; border: none; color: #ffffff;}
+.row input[type=text],
+.row input[type=number],
+.row input[type=email]{height: 40px; width: 83%; background-color: transparent; border: none; color: #ffffff;}
+.btn_wrap{display: flex; justify-content: space-between;}
+.btn_wrap .input_box input[type=checkbox]{margin-right: 5px; vertical-align: -1px;}
+.btn_wrap div{width: 49%;line-height: 50px;}
+.btn_wrap button{width: 49%;background-color: rgba(0, 0, 0, 0.85); color: #ffffff; height: 50px; line-height: 50px; border-radius: 4px;}
+
+table.question_table{width: 960px; margin: 0 auto; border-collapse: collapse;table-layout: fixed;}
+table.question_table tr,
+table.question_table td{line-height: 45px;}
+table.question_table td:nth-child(5){text-align: left;white-space: nowrap;}
+.btn_wrap1 {display: flex;justify-content: center;width: 960px;margin: 0 auto;align-items: center;}
+.btn_wrap1 button{cursor: pointer;}
