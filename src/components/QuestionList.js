@@ -83,7 +83,7 @@ function QuestionList({ refreshKey = 0 }) {
   // [목록 조회] 백엔드 GET /api/question 호출 후 data 상태 갱신
   const loadData = () => {
     axios
-      .get('http://localhost:9070/api/question')
+      .get('https://port-0-backend-my6qu87ic7338337.sel3.cloudtype.app/api/question')
       .then((res) => {
         // 응답이 배열일 수도, { data: [...] } 객체일 수도 있으므로 안전하게 꺼냄
         const list = Array.isArray(res.data)
